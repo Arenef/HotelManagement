@@ -6,19 +6,7 @@
 - **Tên đăng nhập:** `admin`
 - **Mật khẩu:** `123`
 
-> Lưu ý: Thông tin đăng nhập được cấu hình tại `src/main/java/com/example/hotelmis/view/LoginDialog.java`.
-
-### Cấu hình Cơ sở dữ liệu (MySQL)
-- **URL:** `jdbc:mysql://localhost:3306/hotel_management_system`
-- **User:** `root`
-- **Password:** `4Nhan4Bang16@`
-
-> Có thể thay đổi thông số kết nối tại `src/main/resources/META-INF/persistence.xml`.
-
----
-
 ## Giới thiệu dự án
-
 **HotelMIS** là ứng dụng desktop quản lý nghiệp vụ khách sạn viết bằng **Java 17** và **Java Swing**, sử dụng **Hibernate ORM (JPA 3.2)** để làm việc với cơ sở dữ liệu **MySQL** chuẩn hóa 3NF.
 
 Dự án được tổ chức theo **kiến trúc 3 lớp** (`DAO` → `Service` → `Controller` → `View`) kết hợp tiêm phụ thuộc thủ công (Manual Dependency Injection) tại `AppLauncher`.
